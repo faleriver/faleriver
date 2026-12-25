@@ -4,8 +4,9 @@ Java / React / Go / Python
 ### Open source
 - opentelemetry-go #9736, #9741 — merged
 - opentelemetry-go-contrib #10525 — merged
+- argoproj/argo-cd #31832 — merged
 - Reviews that maintainers acted on: prometheus-operator #9104/#9115, prometheus #20893, kube-prometheus #2944
-- Open PRs: Alertmanager #5858, Collector #16740, Argo CD #31832
+- Open PRs: Alertmanager #5858, Collector #16740
 
 ### Projects
 - RecallVault — self-hosted knowledge base, Next.js 15 + Go + Python ONNX + pgvector
